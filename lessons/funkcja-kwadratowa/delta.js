@@ -1,0 +1,10 @@
+import {f} from '../../js/math.js';
+
+export default {id:'delta',name:'Ile rozwiązań?',about:'Co naprawdę mówi delta',steps:[
+ {t:'drag',h:'Ustaw c tak, żeby parabola miała dokładnie jedno miejsce zerowe',p:'Zmieniaj c i patrz na deltę pod wykresem.',form:'c',from:{c:-2},goal:{c:1},free:1,ctrl:['c'],hint:'Wierzchołek musi dotknąć osi x.',why:'Parabola dotyka osi dokładnie wtedy, gdy Δ = 0.'},
+ {t:'choice',h:'Parabola nie ma żadnego punktu wspólnego z osią x. Co wiesz o delcie?',p:'Przypomnij sobie, co działo się dla dużych c.',opts:[['Δ > 0','Wtedy parabola przecina oś w dwóch miejscach.'],['Δ = 0','Wtedy parabola dotyka osi w jednym punkcie.'],['Δ < 0'],['Nic, bo zależy to od a','Znak a zmienia kierunek ramion, ale nie liczbę miejsc zerowych przy danej delcie.']],ok:2,why:'Ujemna delta to brak miejsc zerowych. Z ujemnej liczby nie wyciągniesz pierwiastka rzeczywistego.',g:{form:'c',o:{c:3}}},
+ {t:'say',h:'Delta liczy przecięcia z osią x',rule:'Δ = b² − 4ac',p:'Δ > 0 daje dwa rozwiązania, Δ = 0 jedno, a Δ < 0 żadnego. Gdy Δ ≥ 0, rozwiązania to x = (−b ± √Δ) / 2a.'},
+ {t:'num',h:`Oblicz deltę dla równania ${f('2x² − 3x − 2 = 0')}`,p:'a = 2, b = −3, c = −2.',ans:25,trap:{'-7':'Zgubiony znak: −4 · 2 · (−2) = +16.','7':'b² = (−3)² = 9, a do tego dodajesz 16.','-25':'(−3)² to 9, nie −9.'},hint:'b² = 9. Teraz policz −4ac, pilnując znaków.',why:'Δ = (−3)² − 4 · 2 · (−2) = 9 + 16 = 25.'},
+ {t:'choice',h:`Skoro Δ = 25, rozwiązania ${f('2x² − 3x − 2 = 0')} to:`,p:'Skorzystaj ze wzoru na pierwiastki.',opts:[['x = −½ lub x = 2'],['x = ½ lub x = −2','We wzorze jest −b, a tutaj −b = 3.'],['x = −1 lub x = 4','Dzielisz przez 2a = 4, a nie przez 2.'],['x = −5,5 lub x = 7','Najpierw √25 = 5, dopiero potem podstawiasz.']],ok:0,why:'x = (3 ± 5) / 4, czyli −½ oraz 2.',g:{form:'i',o:{a:2,u:-.5,v:2}}},
+ {t:'num',h:`Dla jakiego m równanie ${f('x² − 6x + m = 0')} ma dokładnie jedno rozwiązanie?`,p:'Zadanie z parametrem w najprostszej wersji.',ans:9,trap:{'-9':'Δ = 36 − 4m. Rozwiąż jeszcze raz 36 − 4m = 0.','36':'36 to b². Zostało jeszcze −4m.'},hint:'Jedno rozwiązanie oznacza Δ = 0.',why:'36 − 4m = 0, więc m = 9. Równanie to wtedy (x − 3)² = 0.'}
+]};
