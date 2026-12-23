@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matura w Pigułce</title>
+<meta name="claude:search" content="Polska aplikacja do nauki matematyki do matury przez działanie, w stylu interaktywnych kursów. Uczeń przeciąga parabole, odpowiada na pytania i od razu dostaje wyjaśnienie błędu. Trzy lekcje o funkcji kwadratowej i losowy trening. Żółte tło, duży wykres, postęp w kształcie kapsułki.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="home">
+<header class="hero"><div class="in"><div>
+<p class="brand">Matura w Pigułce</p>
+<h1>Funkcja kwadratowa bez wkuwania</h1>
+<p>Złap wierzchołek paraboli i przesuń go. Patrz, co dzieje się ze wzorem.</p>
+<button class="go" id="start"></button></div>
+<div><div id="heroG"></div><p class="f live" id="heroF" aria-live="polite"></p></div></div></header>
+<main class="in path"><div class="top"><h2>Lekcje</h2><p id="streak"></p></div><div id="list"></div></main>
+</div>
+<div id="lesson" hidden>
+<div class="in bar"><button class="x" id="quit" aria-label="Wróć do listy lekcji">×</button><div class="cap" id="prog"></div></div>
+<main class="in" id="stage"></main>
+<div class="foot" id="foot"><div class="in"><div id="fb" role="status"></div><div><button class="ghost" id="show" hidden>Pokaż rozwiązanie</button> <button class="go" id="act"></button></div></div></div>
+</div>
+<script type="module" src="js/app.js"></script>
+</body></html>
